@@ -7,7 +7,7 @@
 # objeví i bez zápisu sem (pod názvem souboru). Tento soubor jen přidává hezký název a popis.
 # Adresa příjmu hlášení z položky „Nahlásit problém nebo návrh“ (MiniApps 3.4 a novější; starší verze řádek ignorují):
 # hlaseni: https://script.google.com/macros/s/AKfycbzeUyL7wDW38DkipXRu9eoXXvbU2EkWXTz3Uc-DUxwhgBnlQzRopzgCcUhSvubeNwKo/exec
-Novinky_v_MiniApps.txt |  | Novinky | změněno 28. listopadu 2026 |  |  | 
+Novinky_v_MiniApps.txt |  | Novinky | změněno 7. prosince 2026 |  |  | 
 aktualizator.exe |  | Aktualizátor | spusťte jako správce; aktualizuje programy příkazem winget a dalšími službami (Microsoft Store, Windows Update a vlastní aktualizátory programů)
 baterie.exe | baterie-prirucka.docx | Sledování baterie | slouží k pravidelnému oznamování stavu baterie
 chat-instalator.exe | Chat_s_ChatGPT_prirucka.docx | ChatGPT | přístupný chat s ChatGPT bez API klíče (instalátor) | instalator | 0.3.6 | ChatSChatGPT_LukasOtahal
