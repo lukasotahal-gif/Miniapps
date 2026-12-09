@@ -15,7 +15,7 @@ Všechny programy:
 - Programy lze používat i při zapnutém Inteligentním řízení aplikací ve Windows 11.
 - Pokud by Windows přesto hlásily, že zablokovaly některé funkce, nejspíš jde o hlas převodu textu na řeč od jiného výrobce, který není podepsaný. Pomůže nastavit jako výchozí hlas Microsoftu, například Microsoft Jakub.
 
-== 28. listopadu 2026 – Pošta a Editor 1.2026.1128.49
+== 28. listopadu 2026 – Pošta a Editor 1.2026.1128.50
 
 Editor a Čtečka dokumentů:
 - Místo tlačítka Diktovat je tlačítko Hledat. Hledání v textu otevře také Ctrl+F nebo F8. Odečítač přečte celý řádek s nalezeným textem, na konci textu hledání pokračuje od začátku. Diktovat můžete dál zkratkou Windows+H.
