@@ -1,6 +1,21 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
+== 9. prosince 2026 – Poznámky 1.0 (instalátor), Diář 1.5
+
+Poznámky:
+- Poznámky se nově instalují instalátorem. Na Ploše a v nabídce Start budou zástupci Poznámky a Poznámky – příručka.
+- Poznámky se synchronizují s mobilem. Stáhněte si do iPhonu nebo Androidu aplikaci Joplin a zapněte v ní synchronizaci s OneDrive. Když je v počítači přihlášený stejný OneDrive, poznámky z počítače uvidíte v mobilu a poznámky z mobilu v aplikaci Poznámky.
+- Synchronizace probíhá potichu při otevření a zavření Poznámek. Okno ani ovládání se nemění.
+- Klávesa Delete v seznamu smaže poznámku hned, bez dotazu. Tlačítko Smazat se dál ptá.
+- Poznámky se ukládají do vaší uživatelské složky a bezpečněji, takže se nepoškodí ani při výpadku proudu. Dosavadní poznámky si program při prvním spuštění převezme sám.
+- Dřívější samostatnou aplikaci Poznámky stáhněte v MiniApps znovu jako instalátor.
+- Příručka má novou kapitolu o synchronizaci s mobilem.
+
+Diář:
+- Čas události se vybírá po pěti minutách.
+- Po přidání nebo úpravě zůstane kurzor na přidané či upravené události, po smazání na následující.
+
 == 7. prosince 2026 – Aktualizátor, ChatGPT 0.3.6, Odpočet času 1.1.3, Automatické vypnutí počítače 1.1.3, Sledování baterie
 
 Nový program Aktualizátor:
