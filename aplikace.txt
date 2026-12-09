@@ -11,7 +11,7 @@ Novinky_v_MiniApps.txt |  | Novinky | změněno 7. prosince 2026 |  |  |
 aktualizator.exe |  | Aktualizátor | spusťte jako správce; aktualizuje programy příkazem winget a dalšími službami (Microsoft Store, Windows Update a vlastní aktualizátory programů)
 baterie.exe | baterie-prirucka.docx | Sledování baterie | slouží k pravidelnému oznamování stavu baterie
 chat-instalator.exe | Chat_s_ChatGPT_prirucka.docx | ChatGPT | přístupný chat s ChatGPT bez API klíče (instalátor) | instalator | 0.3.6 | ChatSChatGPT_LukasOtahal
-diar-instalace.exe | diar-prirucka.docx | Diář | přístupný diář událostí s datem a časem (instalátor) | instalator | 1.4.0.0 | Diar
+diar-instalace.exe | diar-prirucka.docx | Diář | přístupný diář událostí s datem a časem (instalátor) | instalator | 1.5.0.0 | Diar
 diktafon.exe | diktafon-prirucka.docx | Diktafon | přístupný diktafon, nahrávání do MP3 (záložně WAV)
 diktovani.exe |  | Diktování pro Windows | diktování hlasem do libovolného programu; vyžaduje vlastní klíč OpenAI s nabitým kreditem, bez kreditu diktování nefunguje
 hlas.exe | hlas-prirucka.docx | Nastavení hlasu | šipkami si vyberete český hlas pro převod textu na řeč a klávesou Enter jej nastavíte jako výchozí
@@ -19,7 +19,7 @@ hodiny.exe | hodiny-prirucka.docx | Hlasové hodiny | v pravidelných intervalec
 kopirka.exe | kopirka-prirucka.docx | Kopírka | po spuštění naskenuje stránku a automaticky pošle text i obraz do tiskárny
 odpocet-casu-instalace.exe | odpocet-casu-prirucka.docx | Odpočet času | slouží jako minutka a upozornění hlasem (instalátor) | instalator | 1.1.3 | OdpocetCasu
 posta-editor.exe | posta-editor-prirucka.docx | Pošta a Editor | e-mailový klient, textový editor a čtečka dokumentů (instalátor) | instalator | 1.2026.1128.50 | PostaEditor
-poznamky.exe | poznamky-prirucka.docx | Poznámky | jednoduchá aplikace na krátké textové poznámky
+poznamky-instalace.exe | poznamky-prirucka.docx | Poznámky | stáhněte si do iPhonu nebo Androidu aplikaci Joplin a zapněte v ní synchronizaci s OneDrive; když je v počítači přihlášený stejný OneDrive, poznámky z počítače uvidíte v mobilu a poznámky z mobilu v aplikaci Poznámky (instalátor) | instalator | 1.0.0.0 | Poznamky
 rim-cestina.exe |  | Čeština pro Remote Incident Manager | umožňuje do programu Remote Incident Manager přidat a odebrat češtinu
 skener.exe | skener-prirucka.docx | Skener OCR | naskenuje stránku, rozpozná text, přečte ho nahlas hlasem, který je ve Windows nastaven v převodu textu na řeč, a stránky uloží do jednoho PDF v Dokumentech
 svatky.exe | svatky-prirucka.docx | Svátky | seznam českých svátků, možnost hledání podle jména a data
