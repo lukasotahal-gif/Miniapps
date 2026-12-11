@@ -1,6 +1,21 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
+== 11. prosince 2026 – Poznámky 1.1
+
+Poznámky:
+- Poznámka může mít více řádků. V seznamu je dál každá poznámka na jednom řádku, místo konců řádků je v ní lomítko („ / “). Mezerník zkopíruje poznámku i s konci řádků.
+- Okno pro přidání a úpravu poznámky nemá nadpis, takže na braillském řádku je jen samotný text poznámky. Text se při úpravě neoznačí a kurzor stojí na začátku textu, aby se omylem nepřepsal.
+- Po přidání, úpravě i smazání se kurzor vrátí do seznamu na danou poznámku. Odečítač nejdřív řekne „Přidáno.“, „Upraveno.“ nebo „Smazáno.“ a teprve potom text poznámky, jednou.
+- Hlášení programu se zobrazí i na braillském řádku NVDA a JAWS.
+- Po otevření stojí kurzor v seznamu na poznámce, na které jste skončili.
+- Nová nabídka Nástroje (levý Alt nebo Alt+N) s položkou Nastavení:
+  - Chování Enteru: Uložení poznámky (výchozí), nebo Nový řádek – pak se poznámka uloží klávesami Ctrl+Enter.
+  - Chování Home a End v seznamu: Začátek a konec seznamu (výchozí), nebo Začátek a konec poznámky.
+  - Po otevření poznámek: Přesun na nejnovější poznámku, nebo Přesun na posledně zobrazenou poznámku (výchozí).
+- Synchronizace s Joplinem zachová víceřádkové poznámky: v Joplinu je nadpisem první řádek a textem celá poznámka.
+- Příručka má nové kapitoly Nastavení a Hmatový (braillský) řádek.
+
 == 9. prosince 2026 – Poznámky 1.0 (instalátor), Diář 1.5
 
 Poznámky:
