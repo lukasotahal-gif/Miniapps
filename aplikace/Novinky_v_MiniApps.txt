@@ -1,6 +1,16 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
+== 12. prosince 2026 – Poznámky 1.1.1
+
+Poznámky:
+- Poznámky si samy nainstalují skript pro JAWS a doplněk pro NVDA, stejně jako Pošta – po prvním spuštění a znovu, když chybí nebo jsou starší. V seznamu poznámek a v okně Nová a Úprava pak odečítač neohlašuje typ prvku (editační víceřádkové pole, edit, panel), čte jen text poznámky. JAWS je potřeba po instalaci restartovat, restart NVDA Poznámky nabídnou samy.
+- V Nastavení je nové zaškrtávátko Instalovat skripty pro JAWS a NVDA (ve výchozím stavu zapnuté).
+- Po otevření okna pro novou poznámku nebo úpravu odečítač řekne jen hlasem „Nová“ nebo „Úprava“; na braillském řádku je jen text poznámky.
+- V okně Nová a Úprava funguje označování textu jako v běžném editoru (Shift+šipky, Shift+Home a End, Ctrl+A označí vše), Ctrl+Backspace smaže slovo.
+- Na braillském řádku je v seznamu jen text poznámky, stejný, jaký čte odečítač.
+- Opraveno: synchronizace s Joplinem během otevřené úpravy už nemůže uložit změnu do jiné poznámky, zavření programu z hlavního panelu nezahodí rozepsanou poznámku a seznam se zobrazí celý i při velkém množství poznámek.
+
 == 11. prosince 2026 – Poznámky 1.1
 
 Poznámky:
