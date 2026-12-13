@@ -1,7 +1,7 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
-== 13. prosince 2026 – Pošta a Editor 1.2026.1128.54
+== 13. prosince 2026 – Pošta a Editor 1.2026.1128.55
 
 Pošta – rychlejší práce i s mnoha složkami a zprávami:
 - Pošta si na pozadí předem stáhne 50 nejnovějších zpráv v každé složce, nejen v Doručené poště. Otevřená zpráva se pak zobrazí hned, bez čekání na server. U velkých zpráv se předem stáhne jen text a přílohy se dotáhnou, až když je otevřete.
@@ -13,6 +13,8 @@ Pošta – rychlejší práce i s mnoha složkami a zprávami:
 - U Gmailu se nová pošta zjišťuje rychleji.
 - Stažené zprávy a seznamy složek se při zavření Pošty uloží na disk, zašifrované pod vaším účtem Windows (přečíst je můžete jen vy). Po dalším spuštění se otevřou hned. Ukládá se nejvýš 100 zpráv na složku a 48 MB celkem.
 - V Nastavení je nové zaškrtávátko Ukládat zprávy na disk (šifrovaně), ve výchozím stavu zapnuté, a tlačítko Smazat mezipaměť. Po vypnutí se uložené zprávy z disku hned smažou.
+- Smazané a přesunuté zprávy (i smazané na webu nebo v telefonu) se zapomenou i v paměti, takže se neukládají na disk.
+- Po návratu Pošty z oznamovací oblasti se první složka otevře rychleji, bez nového přihlášení k serveru.
 
 == 12. prosince 2026 – Poznámky 1.1.1
 
