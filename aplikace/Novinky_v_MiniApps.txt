@@ -1,6 +1,11 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
+== 14. prosince 2026 – Konference MiniApps
+
+Chcete dostávat e-mailem novinky a informace o aplikacích z MiniApps? Přihlaste se do konference MiniApps pomocí tohoto formuláře:
+https://1url.cz/@prihlasenidokonferenceminiapps
+
 == 13. prosince 2026 – Pošta a Editor 1.2026.1128.57
 
 Pošta – rychlejší práce i s mnoha složkami a zprávami:
