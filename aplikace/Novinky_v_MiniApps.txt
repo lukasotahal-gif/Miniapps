@@ -1,6 +1,23 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
+== 16. prosince 2026 – Chat s ChatGPT 0.3.8, Pošta a Editor 1.2026.1128.58 (testovací režim)
+
+Upozornění: i tyto změny jsou v testovacím režimu. Pokud narazíte na problém, dejte mi prosím vědět formulářem Nahlásit problém nebo návrh na zlepšení.
+
+Chat s ChatGPT 0.3.8:
+- Diktování dotazu (F2): Chat sám zapne hlasové psaní Windows, které je zdarma a umí česky (potřebuje mikrofon, internet a českou klávesnici). Řeknete dotaz, druhým F2 nebo Enterem ho odešlete. Escape diktování zruší.
+- Hlasový režim (F3 nebo nové tlačítko Hlasový režim před tlačítkem Odeslat): povídáte si s ChatGPT bez klávesnice. Po odmlce se dotaz sám odešle, odpověď přečte čtečka a pak se znovu poslouchá. Konec řeknete slovem konec, klávesou F3 nebo Escape.
+- S JAWS začne poslech hned, jak JAWS odpověď dočte (nebo když čtení přerušíte klávesou). U NVDA se zatím délka čtení odhaduje, Escape spustí poslech hned.
+- Během diktování a poslechu čtečka mlčí, aby nemluvila do mikrofonu. Chat si k tomu sám nainstaluje skript pro JAWS a doplněk pro NVDA (po instalaci doplňku nabídne restart NVDA, JAWS je potřeba restartovat). Řeč se zapne sama po skončení diktování, při přepnutí do jiného okna a nejpozději po minutě.
+- Položka Popsat okno se jmenuje Popsat okno, ve kterém stojí kurzor (Ctrl+Alt+Shift+O kdekoli ve Windows).
+- Doporučujeme sluchátka. Příručka je doplněná.
+
+Pošta a Editor 1.2026.1128.58:
+- Delete v otevřené zprávě zprávu smaže (podle nastavení s potvrzením) a rovnou otevře následující zprávu, kurzor je v jejím textu.
+- Když Pošta zrovna pracuje (třeba synchronizuje po návratu k počítači), stisk se už nezahodí s hlášením Chvilku počkejte, aplikace pracuje. Pošta si ho zapamatuje a provede, jakmile předchozí práce skončí. Týká se to otevření zprávy a složky, další a předchozí zprávy, mazání, přesunu, archivace, uložení a přeposlání. U mazání a přesunu se akce neprovede, když se seznam mezitím změnil.
+- Indikátor průběhu už na začátku neříká nulu (například jen Přesouvám 6 zpráv).
+
 == 16. prosince 2026 – Chat s ChatGPT 0.3.7 a Poznámky 1.1.2 (testovací režim)
 
 Upozornění: dnešní změny jsou v testovacím režimu. Zatím nebyly vyzkoušeny ve všech situacích, s JAWS i NVDA. Pokud narazíte na problém, dejte mi prosím vědět formulářem Nahlásit problém nebo návrh na zlepšení.
