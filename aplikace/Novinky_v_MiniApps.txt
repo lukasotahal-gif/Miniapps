@@ -6,12 +6,12 @@ Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 Upozornění: dnešní změny jsou v testovacím režimu. Zatím nebyly vyzkoušeny ve všech situacích, s JAWS i NVDA. Pokud narazíte na problém, dejte mi prosím vědět formulářem Nahlásit problém nebo návrh na zlepšení.
 
 Chat s ChatGPT 0.3.7:
-- Velké soubory a archivy ZIP: přiložit jde i velký soubor, například televizní program v HTML o velikosti několika gigabajtů. ChatGPT ho nedostane celý ve zprávě, ale hledá v něm sám a čte jen to, co k odpovědi potřebuje. Archiv ZIP se rozbalí. Soubor se jen čte, nic se v něm nemění.
-- Vytváření souborů: po zapnutí volby v nabídce Soubor může ChatGPT na požádání vytvořit soubor, například přehled filmů na týden. Zapisuje jen do složky Dokumenty, Chat s ChatGPT, a program oznámí, co vzniklo.
+- Velké soubory a archivy ZIP: přiložit jde i velký soubor o velikosti několika gigabajtů. ChatGPT ho nedostane celý ve zprávě, ale hledá v něm sám a čte jen to, co k odpovědi potřebuje. Archiv ZIP se rozbalí. Soubor se jen čte, nic se v něm nemění.
+- Vytváření souborů: po zapnutí volby v nabídce Soubor může ChatGPT na požádání vytvořit soubor. Zapisuje jen do složky Dokumenty, Chat s ChatGPT, a program oznámí, co vzniklo.
 - Ovládání webového prohlížeče (zkušební): ChatGPT může otevřít stránku v Edge, číst ji, klikat a vyplňovat formuláře. Před každým kliknutím, psaním nebo odesláním se program zeptá v okně Ano/Ne. Hesla ani čísla karet ChatGPT nezadává. Ctrl+B přepne do okna prohlížeče a zpět. Potřebuje Node.js, program ho při zapnutí sám nainstaluje.
 - Popis obrazovky: Ctrl+Alt+Shift+O kdekoli ve Windows vyfotí aktivní okno a ChatGPT popíše, co v něm je: text, hlášení, tlačítka.
 - Vyhledávání na webu je teď vždy živé, takže ChatGPT zná aktuální zprávy, počasí nebo jízdní řády. Když vyhledáváním nic nenajde nebo se ptáte na konkrétní web, stáhne si stránku a prohledá ji sám (volba v nabídce Soubor, ve výchozím stavu zapnutá).
-- Oblíbené dotazy: nová nabídka Oblíbené (Alt+O) a klávesy Ctrl+1 až Ctrl+9. Dotaz se odešle jednou klávesou, a když k němu patří příloha (například nejnovější soubor s televizním programem ze Stažených souborů), přiloží se sama. Seznam dotazů upravíte v Poznámkovém bloku.
+- Oblíbené dotazy: nová nabídka Oblíbené (Alt+O) a klávesy Ctrl+1 až Ctrl+9. Dotaz se odešle jednou klávesou, a když k němu patří příloha, přiloží se sama (vezme se nejnovější soubor, který odpovídá zadání). Seznam dotazů upravíte v Poznámkovém bloku.
 - Kontextová nabídka (klávesa Aplikace nebo Shift+F10) v poli Zpráva, v Historii i v seznamu konverzací nabízí, co se dá v chatu právě dělat, včetně všech voleb z nabídky Soubor.
 - Meta Muse (volitelné, placené, vlastní API klíč): místo ChatGPT můžete psát s Muse od společnosti Meta. Muse umí i obrázky a po každé odpovědi zapíše do Historie počet tokenů a přibližnou cenu.
 - Příručka je doplněná o všechny novinky (kapitola 9).
