@@ -1,6 +1,14 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
+== 16. prosince 2026 – Chat s ChatGPT 0.3.9 (testovací režim)
+
+- V hlasovém režimu s JAWS se poslech už nezapne před koncem odpovědi. JAWS přečte odpověď celou a skript pro Chat dá vědět, až JAWS dočte. Po aktualizaci je potřeba JAWS restartovat.
+- Když skript JAWS ještě není načtený, poslech začne podle opatrnějšího odhadu délky čtení.
+- Při odchodu z Chatu do jiného programu se řeč JAWS vždy zapne, ani při diktování nezůstane ztlumená.
+- Položky v nabídce se jmenují Diktování (F2) a Hlasový režim (F3).
+- Nová položka v nabídce Soubor: Zkontrolovat instalaci skriptu a doplňku odečítače. Ukáže, zda je skript JAWS a doplněk NVDA nainstalovaný a načtený.
+
 == 16. prosince 2026 – Chat s ChatGPT 0.3.8, Pošta a Editor 1.2026.1128.58 (testovací režim)
 
 Upozornění: i tyto změny jsou v testovacím režimu. Pokud narazíte na problém, dejte mi prosím vědět formulářem Nahlásit problém nebo návrh na zlepšení.
