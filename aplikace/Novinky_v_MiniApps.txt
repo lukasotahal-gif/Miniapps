@@ -1,6 +1,16 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
+== 16. prosince 2026 – Skener OCR 1.7 a Kopírka 1.1 (testovací režim)
+
+- Oprava: po posledních aktualizacích Windows mohly oba programy hlásit, že je skener vypnutý nebo odpojený, i když fungoval v jiných programech. Když je nainstalováno víc skenerů, programy je teď zkoušejí postupně, dokud nenajdou připojený, a řeknou, který připojený není.
+- Když jeden způsob skenování selže (ovladač TWAIN, Windows WIA nebo síťový skener), programy samy zkusí ostatní. Skener a způsob, který naposledy fungoval, si pamatují a příště začnou jím.
+- Papír v podavači: když je v podavači skeneru papír, skenuje se z podavače, jinak ze skla. U skenerů jen s podavačem se použije vždy podavač. Z podavače se vezme jen jedna stránka.
+- Prázdná stránka: když se naskenuje prázdné sklo nebo bílý papír, program zkusí podavač. Když je prázdná i potom, řekne „Stránka je prázdná“ a čeká na Enter; Kopírka nic nevytiskne.
+- Okno ovladače skeneru se otevře jen tehdy, když jiný způsob skenování není.
+- Síťový skener, který je zrovna zaneprázdněný, program počká; řekne „Skener je zaneprázdněný, čekám.“
+- Průběh se zapisuje do protokolu ve složce dočasných souborů (Windows+R, napište %TEMP% a Enter): skener_log.txt a kopirka_log.txt. Při potížích ho prosím pošlete.
+
 == 16. prosince 2026 – Chat s ChatGPT 0.3.15 (testovací režim)
 
 - Hlasový režim pozná konec čtení odpovědi podle zvuku čtečky: jakmile NVDA nebo JAWS dočte a chvíli je ticho, Chat hned začne poslouchat. Nezáleží na rychlosti řeči ani na hlasu. Když se zvuk čtečky sledovat nedá, délka čtení se odhadne.
