@@ -9,6 +9,7 @@ Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 - Nová volba v nabídce Soubor: Hlasový režim: poslech spouštět ručně (F2 nebo Escape). Po přečtení odpovědi pak Chat počká, až poslech spustíte sami.
 - Když si po odpovědi čtete klávesami (šipky a podobně), poslech se odloží; spustíte ho F2 nebo Escape.
 - Skript JAWS pro Chat je upravený, po aktualizaci restartujte JAWS.
+- Důležité při prvním spuštění: po prvním zapnutí hlasového režimu nebo diktování se Windows někdy zeptají na sdílení hlasových klipů a je potřeba to potvrdit tlačítkem Ano. Během diktování je ale řeč čtečky ztlumená, takže dotaz neuslyšíte. Pokud vám po prvním spuštění diktování nebo hlasový režim nefunguje, zapněte si řeč čtečky (NVDA: Insert+S, dokud neuslyšíte Mluvit; JAWS: Insert+mezerník a pak S) a dotaz potvrďte tlačítkem Ano.
 
 == 16. prosince 2026 – Chat s ChatGPT 0.3.9 (testovací režim)
 
