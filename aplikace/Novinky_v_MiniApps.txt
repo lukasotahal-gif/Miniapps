@@ -1,6 +1,10 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
+== 18. prosince 2026 – Poznámky 1.1.4 (testovací režim)
+
+- Poznámky: s odečítačem JAWS se po přidání nebo smazání poznámky už neozve „pos“ před hláškou „Přidáno“. Oprava je nově přímo v programu, nejen ve skriptu pro JAWS.
+
 == 18. prosince 2026 – Poznámky 1.1.3 a Diktování pro Windows 2.6 (testovací režim)
 
 - Poznámky: s odečítačem JAWS se po přidání, úpravě nebo smazání poznámky už neozve useknuté „poz“ před hláškou „Přidáno“. Opravený skript pro JAWS se po spuštění Poznámek doinstaluje sám.
