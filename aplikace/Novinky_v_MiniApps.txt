@@ -1,10 +1,6 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
-== 18. prosince 2026 – Pošta a Editor 1.2026.1128.63 (testovací režim)
-
-- JAWS: se zapnutou volbou Neříkat prvky a informace kolem nich už v seznamu složek a zpráv neříká pořadí položky (jedna z osmi), ani při pohybu šipkami. Nastavení JAWS kvůli tomu není potřeba měnit. Skript JAWS Pošta aktualizuje sama, JAWS je potřeba restartovat.
-
 == 18. prosince 2026 – Pošta a Editor 1.2026.1128.62 (testovací režim)
 
 - JAWS: čtení položek v seznamu složek a zpráv je zase jako dřív, verze 1128.61 v seznamech mlčela. S volbou Neříkat prvky a informace kolem nich JAWS dál neříká název okna, názvy seznamů ani slovo tlačítko. Pořadí položky (jedna z osmi) vypnete v JAWS jen pro Poštu: v Poště Insert+F2, Settings Center, vyhledat Pozice a vypnout Informace o pozici. Skript JAWS Pošta aktualizuje sama, JAWS je potřeba restartovat.
