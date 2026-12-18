@@ -1,6 +1,12 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
+== 18. prosince 2026 – Poznámky 1.1.3 a Diktování pro Windows 2.6 (testovací režim)
+
+- Poznámky: s odečítačem JAWS se po přidání, úpravě nebo smazání poznámky už neozve useknuté „poz“ před hláškou „Přidáno“. Opravený skript pro JAWS se po spuštění Poznámek doinstaluje sám.
+- Diktování: nové modely OpenAI. Přepis řeči používá jen gpt-transcribe (starší whisper-1 OpenAI ruší), úprava textu nový model gpt-6.1-terra se zálohou gpt-5.6-terra. Starší modely řady GPT-4 a gpt-5-mini se už nepoužívají.
+- Diktování: když automatické nastavení proxy nefunguje (například na starších Windows), použije se výchozí nastavení a přepis i úprava textu fungují dál.
+
 == 16. prosince 2026 – Skener OCR 1.7 a Kopírka 1.1 (testovací režim)
 
 - Oprava: po posledních aktualizacích Windows mohly oba programy hlásit, že je skener vypnutý nebo odpojený, i když fungoval v jiných programech. Když je nainstalováno víc skenerů, programy je teď zkoušejí postupně, dokud nenajdou připojený, a řeknou, který připojený není.
