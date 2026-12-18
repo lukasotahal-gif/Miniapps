@@ -1,6 +1,12 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
+== 18. prosince 2026 – Pošta a Editor 1.2026.1128.60 (testovací režim)
+
+- Volba stručných hlášení se teď jmenuje Neříkat prvky a informace kolem nich (název okna a seznamu, slovo tlačítko, pořadí). Najdete ji v Nastavení, Zobrazované informace.
+- JAWS: s touto volbou v seznamu složek a zpráv už neříká pořadí (jedna z osmi), jen text položky. Skript JAWS Pošta aktualizuje sama, JAWS je potřeba restartovat.
+- NVDA: s touto volbou ani po prvním spuštění neříká Doručená okno nebo Pošta okno, rovnou čte zprávu.
+
 == 18. prosince 2026 – Pošta a Editor 1.2026.1128.59 (testovací režim)
 
 - Nová volba Stručná hlášení (Nastavení, Zobrazované informace). Odečítač JAWS nebo NVDA pak v hlavním okně neříká Pošta, Složky seznam, Zprávy seznam, slovo tlačítko ani pořadí položky (jedna z osmi). Po otevření složky hned přečte zprávu, po Escape jen složku, třeba Doručená, u tlačítek jen jejich název. Vypnutá volba = jako dosud. Skript JAWS a doplněk NVDA Pošta aktualizuje sama, JAWS je potřeba restartovat.
