@@ -7,24 +7,6 @@ Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 - Když se Doručená pošta otevírá sama po spuštění Pošty nebo po startu Windows, JAWS ani NVDA už neříkají „Doručená“ a rovnou čtou zprávy. Escape ze zpráv do složek dál řekne název složky.
 - Nové volby v Zobrazovaných informacích (výchozí vypnuto): Řadit zprávy od nejstarších (kurzor se postaví na nejstarší zprávu) a Seskupit zprávy podle odesílatele (zprávy od stejného člověka nebo ze stejné konference jsou pod sebou). Jde zapnout jednu i obě. Šipky, hledání podle počátečního písmene, Ctrl+U, mazání i přesun se řídí tím, jak jsou zprávy seřazené.
 
-== 18. prosince 2026 – Pošta a Editor 1.2026.1128.63 (testovací režim)
-
-- JAWS: se zapnutou volbou Neříkat prvky a informace kolem nich už v seznamu složek a zpráv neříká pořadí položky (jedna z osmi), ani při pohybu šipkami. Nastavení JAWS kvůli tomu není potřeba měnit. Skript JAWS Pošta aktualizuje sama, JAWS je potřeba restartovat.
-
-== 18. prosince 2026 – Pošta a Editor 1.2026.1128.62 (testovací režim)
-
-- JAWS: čtení položek v seznamu složek a zpráv je zase jako dřív, verze 1128.61 v seznamech mlčela. S volbou Neříkat prvky a informace kolem nich JAWS dál neříká název okna, názvy seznamů ani slovo tlačítko. Pořadí položky (jedna z osmi) vypnete v JAWS jen pro Poštu: v Poště Insert+F2, Settings Center, vyhledat Pozice a vypnout Informace o pozici. Skript JAWS Pošta aktualizuje sama, JAWS je potřeba restartovat.
-
-== 18. prosince 2026 – Pošta a Editor 1.2026.1128.61 (testovací režim)
-
-- Oprava pro JAWS: se zapnutou volbou Neříkat prvky a informace kolem nich JAWS v seznamu složek a zpráv mlčel. Teď čte text položky bez pořadí. Skript JAWS Pošta aktualizuje sama, JAWS je potřeba restartovat.
-
-== 18. prosince 2026 – Pošta a Editor 1.2026.1128.60 (testovací režim)
-
-- Volba stručných hlášení se teď jmenuje Neříkat prvky a informace kolem nich (název okna a seznamu, slovo tlačítko, pořadí). Najdete ji v Nastavení, Zobrazované informace.
-- JAWS: s touto volbou v seznamu složek a zpráv už neříká pořadí (jedna z osmi), jen text položky. Skript JAWS Pošta aktualizuje sama, JAWS je potřeba restartovat.
-- NVDA: s touto volbou ani po prvním spuštění neříká Doručená okno nebo Pošta okno, rovnou čte zprávu.
-
 == 18. prosince 2026 – Pošta a Editor 1.2026.1128.59 (testovací režim)
 
 - Nová volba Stručná hlášení (Nastavení, Zobrazované informace). Odečítač JAWS nebo NVDA pak v hlavním okně neříká Pošta, Složky seznam, Zprávy seznam, slovo tlačítko ani pořadí položky (jedna z osmi). Po otevření složky hned přečte zprávu, po Escape jen složku, třeba Doručená, u tlačítek jen jejich název. Vypnutá volba = jako dosud. Skript JAWS a doplněk NVDA Pošta aktualizuje sama, JAWS je potřeba restartovat.
