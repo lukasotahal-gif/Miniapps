@@ -1,7 +1,7 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
-== 20. prosince 2026 – Poznámky 1.1.6 (testovací režim)
+== 20. prosince 2026 – Poznámky 1.1.7 (testovací režim)
 
 - JAWS ani NVDA už neříkají název okna Poznámky – ani po spuštění, ani po přepnutí do programu. Zazní rovnou poznámka, na které stojí kurzor (název zůstává v titulku okna).
 - U tlačítek Přidat, Upravit a Smazat zazní jen jejich název, bez slova tlačítko.
