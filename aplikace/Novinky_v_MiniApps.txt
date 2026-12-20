@@ -1,6 +1,13 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
+== 20. prosince 2026 – Poznámky 1.1.6 (testovací režim)
+
+- JAWS ani NVDA už neříkají název okna Poznámky – ani po spuštění, ani po přepnutí do programu. Zazní rovnou poznámka, na které stojí kurzor (název zůstává v titulku okna).
+- U tlačítek Přidat, Upravit a Smazat zazní jen jejich název, bez slova tlačítko.
+- Po aktualizaci doplňku pro NVDA se Poznámky po spuštění neptají na restart NVDA; doplněk se načte po příštím spuštění NVDA (například Ctrl+Alt+N).
+- Skript JAWS a doplněk NVDA Poznámky aktualizují samy, odečítač je potřeba restartovat.
+
 == 20. prosince 2026 – Pošta a Editor 1.2026.1128.69 (testovací režim)
 
 - V seznamu zpráv Ctrl+R odpoví na zprávu bez jejího otevření (Ctrl+F přeposílá stejně jako dosud). Odpovědět a Přeposlat jsou i v kontextové nabídce zprávy.
