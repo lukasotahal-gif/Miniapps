@@ -1,6 +1,36 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
+== 20. prosince 2026 – Pošta a Editor 1.2026.1128.69 (testovací režim)
+
+- V seznamu zpráv Ctrl+R odpoví na zprávu bez jejího otevření (Ctrl+F přeposílá stejně jako dosud). Odpovědět a Přeposlat jsou i v kontextové nabídce zprávy.
+- Kontakty jsou seřazené podle jména a pak příjmení (Jan Novák). Pořadí změníte v Zobrazovaných informacích, Řazení kontaktů: Jméno a příjmení, nebo Příjmení a jméno.
+- Při importu kontaktů a při ukládání odesílatele po odpovědi Pošta podle seznamu křestních jmen z kalendáře svátků pozná, co je jméno a co příjmení – i u zápisu Novák Jan nebo NOVÁK Jan. Tituly (Ing., Ph.D.) do jména neukládá. Kontaktu bez jména nebo příjmení chybějící část doplní a prohozené jméno a příjmení opraví.
+- Volba Neříkat prvky a informace kolem nich platí i v okně Kontakty: JAWS a NVDA řeknou jen Kontakty a rovnou kontakt, bez slova seznam a bez pořadí. Hledání podle počátečního písmene v seznamu zpráv a kontaktů pak také neříká pořadí. Skript JAWS a doplněk NVDA Pošta aktualizuje sama, odečítač je potřeba restartovat.
+- Drobné opravy stability.
+
+== 20. prosince 2026 – Poznámky 1.1.5 (testovací režim)
+
+- Poznámka s více řádky je v seznamu jen svým prvním řádkem. Celou ji uvidíte po Enteru v okně Úprava.
+- Po přidání nebo úpravě poznámky JAWS ani NVDA před hláškou Přidáno nebo Upraveno už neříkají název okna Poznámky (na pomalejších počítačích to znělo jako „Poznámky, přidáno“). Skript JAWS a doplněk NVDA Poznámky aktualizují samy, odečítač je potřeba restartovat.
+
+== 20. prosince 2026 – Chat s ChatGPT 0.3.19 (testovací režim)
+
+Novinky ze 17. až 20. prosince (verze 0.3.16 až 0.3.19). Vše je v testovacím režimu. Prosím napište mi, jestli je to takhle pro vás pohodlné a užitečné, jestli to má takhle smysl a co byste udělali jinak.
+
+- Hlasové povely bez internetu: mikrofon pořád čeká na krátká slova jako stop, další, zopakuj, kup, ano, ne nebo otázka (spustí diktování). Fungují i do čtení čtečky. Zapnete je v nabídce Hlas.
+- Hlasový režim (F3): otázku řeknete, Chat ji odešle, přečte odpověď a zase poslouchá. V nabídce Hlas si vyberete, co udělá po přečtení odpovědi: hned poslouchat, počkat na F2 nebo Escape, nebo počkat na slovo otázka.
+- Na otázku ChatGPT (třeba Mám potvrdit cookies? Kterou možnost vyberete?) stačí říct ano, ne nebo číslo a odpověď se rovnou odešle.
+- Nákupy: stačí napsat nebo říct obchod. Otevře se okno, kam obchod napíšete nebo nadiktujete (Rohlík, Košík, Globus, alza.cz a další). Rohlík a Košík se připojí přímo, ostatní obchody přes prohlížeč. Po nadiktování se Chat sám zeptá, jestli obchod otevřít.
+- Výsledky hledání v obchodě jsou v seznamu položek (aspoň 10, když jich obchod tolik má). Procházíte je šipkami nebo povely další a předchozí, klávesa V nebo povel přečti všechny je přečte všechny. Kup přidá zboží do košíku, k pokladně jde dojít i hlasem. Odeslání objednávky a platbu potvrzujete vždy jen klávesou.
+- Cookies ChatGPT potvrdí sám, souhlasy s podmínkami a zaškrtávací pole nikdy. Když stránka chce znát vaši polohu, Chat se zeptá, povolit jde i hlasem ano.
+- YouTube: hledání videí do seznamu, přehrání Enterem nebo povelem přehraj, hlasem pauza, další video, hlasitěji, potišeji. Přečtení příspěvků na Facebooku a jiných stránkách: Ctrl+Alt+Shift+P nebo povel přečti příspěvky.
+- Když dojde limit účtu ChatGPT, Chat to řekne i s datem obnovení a upozorní předem při 80 a 95 procentech. Předplatné ChatGPT (Plus, Pro) funguje bez API klíče, stačí se přihlásit svým účtem.
+- Volitelně jde Chat používat s vlastním OpenAI API klíčem (placené podle spotřeby, přesnější diktování a čtení hlasem OpenAI). Výchozí zůstává účet ChatGPT.
+- Nabídky jsou rozdělené podle témat (Soubor, Přílohy a obrazovka, Hlas, Web a nákupy, Oblíbené, Účet a služby, Nastavení, Nápověda). U každé volby je přímo v názvu zapnuto nebo vypnuto.
+- Opravy: Chat už nespadne po zobrazení seznamu položek; JAWS už nehlásí „volání neznámé funkce“; když Chat spadne, protokol z toho spuštění zůstane jako chat_cz_log_predchozi.txt ve složce %TEMP%. Při potížích ho prosím pošlete.
+- Když Chat aktualizuje svůj doplněk pro NVDA, už se po spuštění neptá na restart NVDA a sám ho nerestartuje. Jen to oznámí; doplněk se načte po příštím spuštění NVDA (nebo Ctrl+Alt+N). Na pomalejších počítačích restart NVDA z Chatu zdržoval Průzkumníka.
+
 == 19. prosince 2026 – Pošta a Editor 1.2026.1128.68 (testovací režim)
 
 - JAWS: se zapnutou volbou Neříkat prvky a informace kolem nich teď v seznamu složek a zpráv opravdu čte jen text položky, bez pořadí (jedna z osmi), i při pohybu šipkami. Skript JAWS Pošta aktualizuje sama, JAWS je potřeba restartovat.
