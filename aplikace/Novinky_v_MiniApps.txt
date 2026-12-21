@@ -1,6 +1,10 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
+== 21. prosince 2026 – Přihlášení do konference MiniApps
+
+- V seznamu aplikací je nová položka Přihlášení do konference MiniApps. Po stisku Enteru se v prohlížeči otevře formulář, zadáte do něj svůj e-mail a tlačítkem Odeslat potvrdíte přihlášení.
+
 == 20. prosince 2026 – Poznámky 1.1.7 (testovací režim)
 
 - JAWS ani NVDA už neříkají název okna Poznámky – ani po spuštění, ani po přepnutí do programu. Zazní rovnou poznámka, na které stojí kurzor (název zůstává v titulku okna).

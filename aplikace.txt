@@ -27,3 +27,4 @@ vypinac-instalator.exe | vypinac-prirucka.docx | Automatické vypnutí počíta�
 vstup-na-plochu-instalace.exe |  | Vstup na plochu | po startu automaticky umístí kurzor na plochu (instalátor) | instalator | 1.0.1 | VstupNaPlochu
 vzdalena-pomoc-rim.exe |  | Pokud potřebujete vzdálenou pomoc s počítačem | stiskněte Enter; nainstaluje se Remote Incident Manager v češtině a doplněk RIM Hovor a RIM se sám přepne na přijetí vzdálené pomoci, kde jen zadáte klíč, který vám bude sdělen | instalator bezaktualizace |  | 
 o-autorovi.txt |  | O autorovi a podpora vývoje | změněno 28. listopadu 2026 |  |  | 
+Prihlaseni_do_konference.url |  | Přihlášení do konference MiniApps | otevře formulář MiniApps, zadáte e-mail a tlačítkem Odeslat potvrdíte přihlášení | instalator bezaktualizace | 1 | 
