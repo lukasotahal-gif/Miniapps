@@ -1,6 +1,17 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
+== 22. prosince 2026 – Pošta a Editor 1.2026.1128.81 (testovací režim)
+
+- Editor otevírá soubory bez dotazu na uložení: pojmenovaný soubor se před otevřením dalšího uloží sám, neuložený text se uloží jako záložní kopie do Dokumentů.
+- NVDA v seznamu složek neříká „vybráno“, složku řekne jen jednou a při změně počtu nepřečtených řekne jen nový počet.
+- JAWS při změně počtu nepřečtených zpráv neopakuje číslo dvakrát a po restartu počítače neříká „seznam, 2 z 8“.
+- Po Escape ze seznamu zpráv JAWS i NVDA vždy řeknou složku.
+- Nabídka ikony v oznamovací oblasti se otevírá spolehlivě. Volba Po spuštění otevřít Doručenou poštu platí hned, i při obnovení okna z oznamovací oblasti.
+- Volitelné seskupení zpráv do vláken podle tématu (konference, lidé): šipka vpravo vlákno rozbalí, šipka vlevo sbalí. Zapnete ho v Zobrazovaných informacích, ve výchozím stavu je vypnuté.
+- Po smazání nebo přesunu zprávy se správně upraví počet nepřečtených v cílové složce a seznam cílové složky se obnoví.
+- Skript JAWS a doplněk NVDA Pošta aktualizuje sama, odečítač je potřeba restartovat.
+
 == 21. prosince 2026 – Přihlášení do konference MiniApps
 
 - V seznamu aplikací je nová položka Přihlášení do konference MiniApps. Po stisku Enteru se v prohlížeči otevře formulář, zadáte do něj svůj e-mail a tlačítkem Odeslat potvrdíte přihlášení.
