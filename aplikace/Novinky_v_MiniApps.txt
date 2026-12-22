@@ -1,6 +1,14 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
+== 22. prosince 2026 – Nová aplikace: Čtečka článků 0.22 (testovací režim)
+
+- Jednoduché čtení článků. Napíšete adresu stránky a stisknete Enter. Nahoře máte rovnou seznam článků, každý na jednom řádku. Šipkami se mezi nimi pohybujete a po Enteru se článek otevře a rovnou přečte. Na stránce nemusíte nic hledat.
+- Článek se čte jako souvislý text bez reklam a bez hlášení odkazů a mezititulků. Mezerník čtení zastaví a znovu spustí, Ctrl+šipky skáčou po odstavcích.
+- Program si pamatuje rozečtený článek, F12 otevře další článek ze seznamu a Escape vás vrátí do seznamu.
+- Lištu s cookies potvrdí sám, anglické stránky ukáže rovnou v češtině a oblíbené stránky máte na F7.
+- Funguje s JAWS i NVDA, skript a doplněk přidá instalátor sám. Po instalaci restartujte odečítač.
+
 == 22. prosince 2026 – Pošta a Editor 1.2026.1128.83 (testovací režim)
 
 - Při otevření zprávy JAWS neříká předmět ani popisky polí a rovnou čte zprávu.
