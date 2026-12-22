@@ -1,7 +1,7 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
-== 22. prosince 2026 – Nová aplikace: Čtečka článků 0.22 (testovací režim)
+== 22. prosince 2026 – Nová aplikace: Čtečka článků 0.23 (testovací režim)
 
 - Jednoduché čtení článků. Napíšete adresu stránky a stisknete Enter. Nahoře máte rovnou seznam článků, každý na jednom řádku. Šipkami se mezi nimi pohybujete a po Enteru se článek otevře a rovnou přečte. Na stránce nemusíte nic hledat.
 - Článek se čte jako souvislý text bez reklam a bez hlášení odkazů a mezititulků. Mezerník čtení zastaví a znovu spustí, Ctrl+šipky skáčou po odstavcích.
