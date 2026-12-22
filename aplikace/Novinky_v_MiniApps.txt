@@ -9,8 +9,10 @@ Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 - Lištu s cookies potvrdí sám, anglické stránky ukáže rovnou v češtině a oblíbené stránky máte na F7.
 - Funguje s JAWS i NVDA, skript a doplněk přidá instalátor sám. Po instalaci restartujte odečítač.
 
-== 22. prosince 2026 – Pošta a Editor 1.2026.1128.83 (testovací režim)
+== 22. prosince 2026 – Pošta a Editor 1.2026.1128.86 (testovací režim)
 
+- JAWS v seznamu složek říká počet nepřečtených zpráv jen jednou, i po prvním spuštění a po startu počítače.
+- V Nastavení s zapnutým logováním zapisuje i skript JAWS své události do diagnostického logu.
 - Při otevření zprávy JAWS neříká předmět ani popisky polí a rovnou čte zprávu.
 - JAWS po otevření zprávy už neopakuje řádek zprávy ze seznamu.
 - Skript JAWS Pošta aktualizuje sama, JAWS je potřeba restartovat.
