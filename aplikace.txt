@@ -11,7 +11,7 @@ Novinky_v_MiniApps.txt |  | Novinky | změněno 18. prosince 2026 |  |  |
 aktualizator.exe |  | Aktualizátor | spusťte jako správce; aktualizuje programy příkazem winget a dalšími službami (Microsoft Store, Windows Update a vlastní aktualizátory programů)
 baterie.exe | baterie-prirucka.docx | Sledování baterie | slouží k pravidelnému oznamování stavu baterie
 chat-instalator.exe | Chat_s_ChatGPT_prirucka.docx | ChatGPT | přístupný chat s ChatGPT bez API klíče (instalátor) | instalator | 0.3.19 | ChatSChatGPT_LukasOtahal
-clanky-instalator.exe | clanky-prirucka.docx | Čtečka článků | jednoduché čtení článků: napíšete adresu stránky, nahoře máte rovnou seznam článků a po Enteru se článek otevře a přečte, bez hledání na stránce (instalátor) | instalator | 0.23 | CteckaClanku
+clanky-instalator.exe | clanky-prirucka.docx | Čtečka článků | jednoduché čtení článků a RSS čtečka: nahoře máte rovnou seznam článků a po Enteru se článek otevře a přečte, bez hledání na stránce (instalátor) | instalator | 0.24 | CteckaClanku
 diar-instalace.exe | diar-prirucka.docx | Diář | přístupný diář událostí s datem a časem (instalátor) | instalator | 1.5.0.0 | Diar
 diktafon.exe | diktafon-prirucka.docx | Diktafon | přístupný diktafon, nahrávání do MP3 (záložně WAV)
 diktovani.exe |  | Diktování pro Windows | diktování hlasem do libovolného programu; vyžaduje vlastní klíč OpenAI s nabitým kreditem, bez kreditu diktování nefunguje

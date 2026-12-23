@@ -1,10 +1,20 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
+== 23. prosince 2026 – Čtečka článků 0.24: RSS čtečka (testovací režim)
+
+- Nová RSS čtečka. Na ploše a v nabídce Start je nový zástupce RSS čtečka, který otevře rovnou seznam kanálů. Ve Čtečce článků ho otevřete klávesou F11.
+- Šipkami nahoru a dolů vyberete kanál, Enter otevře seznam jeho článků, šipkami vyberete článek a další Enter ho otevře a přečte jako čistý text. Escape vás vrací o krok zpět: z článku do seznamu článků, ze seznamu článků do seznamu kanálů. F12 otevře další článek z kanálu.
+- V seznamu kanálů jsou tlačítka a místní nabídka Otevřít, Přidat kanál, Upravit, Smazat a Importovat ze souboru (OPML nebo seznam adres). Při přidání stačí adresa webu, program kanál sám najde a uloží jeho název. V místní nabídce je také Hledat kanál podle adresy webu.
+- Na stránce se souhlasem s cookies nebo reklamou jsou tlačítka souhlasu úplně nahoře.
+- Stejný odstavec ani upoutávka na jiný článek se v textu nečtou dvakrát, název článku se neopakuje.
+- Text v adresním řádku, který není adresa, se hledá přes Google.
+- Opraven skript pro JAWS, který se dosud nepřekládal. Doplněk pro NVDA 1.7.4 nabídne program sám. Po instalaci restartujte odečítač.
+
 == 22. prosince 2026 – Nová aplikace: Čtečka článků 0.23 (testovací režim)
 
 - Jednoduché čtení článků. Napíšete adresu stránky a stisknete Enter. Nahoře máte rovnou seznam článků, každý na jednom řádku. Šipkami se mezi nimi pohybujete a po Enteru se článek otevře a rovnou přečte. Na stránce nemusíte nic hledat.
-- Článek se čte jako souvislý text bez reklam a bez hlášení odkazů a mezititulků. Mezerník čtení zastaví a znovu spustí, Ctrl+šipky skáčou po odstavcích.
+- Článek se čte jako souvislý text bez reklam a bez hlášení odkazů a mezititulků. Ctrl+šipky skáčou po odstavcích.
 - Program si pamatuje rozečtený článek, F12 otevře další článek ze seznamu a Escape vás vrátí do seznamu.
 - Lištu s cookies potvrdí sám, anglické stránky ukáže rovnou v češtině a oblíbené stránky máte na F7.
 - Funguje s JAWS i NVDA, skript a doplněk přidá instalátor sám. Po instalaci restartujte odečítač.
