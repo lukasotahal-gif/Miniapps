@@ -9,6 +9,7 @@ Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 - Na stránce se souhlasem s cookies nebo reklamou jsou tlačítka souhlasu úplně nahoře.
 - Stejný odstavec ani upoutávka na jiný článek se v textu nečtou dvakrát, název článku se neopakuje.
 - Text v adresním řádku, který není adresa, se hledá přes Google.
+- Nad prvním článkem v seznamu už není prázdný odstavec ani slovo „stránka“.
 - Opraven skript pro JAWS, který se dosud nepřekládal. Doplněk pro NVDA 1.7.4 nabídne program sám. Po instalaci restartujte odečítač.
 
 == 22. prosince 2026 – Nová aplikace: Čtečka článků 0.23 (testovací režim)
