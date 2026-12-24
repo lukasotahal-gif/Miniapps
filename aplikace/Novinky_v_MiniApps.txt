@@ -1,6 +1,17 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
 
+== 24. prosince 2026 – Čtečka článků 0.26: další vylepšení RSS čtečky (testovací režim)
+
+- Průběh načítání kanálů v Nastavení RSS čtečky: bez indikace, hlasem v procentech, nebo zvukem. Platí i pro Označit vše jako přečtené. Po spuštění RSS čtečky zazní Načítám.
+- Nové volby v Nastavení RSS čtečky: Označovat nedostupné kanály, U článků říkat stáří (například před 2 hodinami, včera) a V Nepřečtených říkat název kanálu.
+- V seznamu kanálů: Ctrl+šipka nahoru a dolů přesune kanál, Ctrl+F najde kanál podle části názvu, F3 najde další, F1 řekne klávesy.
+- F5 v seznamu článků řekne počet nových článků. Shift+F12 otevře předchozí článek z kanálu.
+- Ctrl+S uloží článek do textového souboru, Ctrl+Shift+C zkopíruje adresu článku. Obojí je i v místní nabídce.
+- Shift+F1 řekne klávesy pro místo, kde jste.
+- Srozumitelnější chyby při stahování kanálů a jednotná potvrzení akcí. V Nastavení je nová volba Stručná hlášení.
+- Opraveno: RSS čtečka už po spuštění ani při načítání kanálů neříká adresní řádek, Čtečka článků po spuštění neotevírá nepřečtené články a návrat Escapem do seznamu článků je rychlejší.
+
 == 24. prosince 2026 – Čtečka článků 0.25: nepřečtené články (testovací režim)
 
 - V RSS čtečce je na prvním řádku seznamu kanálů složka Nepřečtené se všemi nepřečtenými články ze všech kanálů.
