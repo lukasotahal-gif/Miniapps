@@ -1,6 +1,23 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Aplikace stáhnete v MiniApps.
 
+== 25. prosince 2026 – Pošta a Editor 1.2026.1128.89 (testovací režim)
+
+Pošta:
+- Nový překlad cizojazyčných zpráv do češtiny. Zpráva se otevře rovnou česky. Zapnete ho v Nastavení, Zobrazované informace. Na výběr je:
+  - Nepřekládat (výchozí).
+  - V počítači, z angličtiny, zdarma. Text zprávy počítač neopouští. Při prvním zapnutí se stáhne jazykový model, asi 36 MB, potom překlad funguje i bez internetu.
+  - Přes OpenAI s vlastním klíčem, ze všech jazyků. Text se odešle do OpenAI a platí se podle jejího ceníku.
+- Mezi překladem a originálem přepnete v kontextové nabídce textu zprávy (klávesa Nabídka nebo Shift+F10): Přejít k originálu, Přejít k překladu. Odpověď a přeposlání pracují s originálem. V překladu může být chyba, důležité údaje si ověřte v originále.
+- Opraveno: v některých zprávách, například z Komerční banky, chyběla čísla a částky.
+
+Editor a Čtečka dokumentů:
+- Při zapnutém překladu se cizojazyčný dokument po otevření přeloží do češtiny. U dlouhého dokumentu se program nejdřív zeptá. Původní soubor se překladem nepřepíše.
+- Tlačítko Hlas se jmenuje Nastavení a najdete ho v nabídce pod levým Altem, nebo klávesou F7.
+
+NVDA:
+- Při označování textu v Poště a Editoru zazní nejdřív „označeno“ a potom označený text. Doplněk Pošta aktualizuje sama, NVDA je potřeba restartovat.
+
 == 25. prosince 2026 – Aktualizátor 1.1
 
 - Opraveno: na konci aktualizace programů se objevila chyba „2 upgrades availa se nepodařilo aktualizovat“, kód 2316632084, i když se všechny programy aktualizovaly správně. Aktualizátor si spletl souhrnnou větu na konci seznamu s dalším programem.
