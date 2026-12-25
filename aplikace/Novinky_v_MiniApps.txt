@@ -1,6 +1,10 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Aplikace stáhnete v MiniApps.
 
+== 25. prosince 2026 – Poznámky 1.1.8 (testovací režim)
+
+- JAWS po přidání nebo úpravě poznámky už neříká „Přidat“. Zazní jen „Přidáno.“ a text poznámky a kurzor je v seznamu na nové poznámce.
+
 == 25. prosince 2026 – Čtečka článků 0.27: opravy pro JAWS a NVDA (testovací režim)
 
 - JAWS: po zavření článku zůstane kurzor v seznamu na článku, který jste četli, a ne na prvním.
