@@ -1,253 +1,31 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
-Nejnovější zprávy jsou nahoře. Aplikace stáhnete v MiniApps.
+Aplikace stáhnete v MiniApps.
 
-== 24. prosince 2026 – Čtečka článků 0.26: další vylepšení RSS čtečky (testovací režim)
+== 25. prosince 2026 – Aktualizátor 1.1
 
-- Průběh načítání kanálů v Nastavení RSS čtečky: bez indikace, hlasem v procentech, nebo zvukem. Platí i pro Označit vše jako přečtené. Po spuštění RSS čtečky zazní Načítám.
-- Nové volby v Nastavení RSS čtečky: Označovat nedostupné kanály, U článků říkat stáří (například před 2 hodinami, včera) a V Nepřečtených říkat název kanálu.
-- V seznamu kanálů: Ctrl+šipka nahoru a dolů přesune kanál, Ctrl+F najde kanál podle části názvu, F3 najde další, F1 řekne klávesy.
-- F5 v seznamu článků řekne počet nových článků. Shift+F12 otevře předchozí článek z kanálu.
-- Ctrl+S uloží článek do textového souboru, Ctrl+Shift+C zkopíruje adresu článku. Obojí je i v místní nabídce.
-- Shift+F1 řekne klávesy pro místo, kde jste.
-- Srozumitelnější chyby při stahování kanálů a jednotná potvrzení akcí. V Nastavení je nová volba Stručná hlášení.
-- Opraveno: RSS čtečka už po spuštění ani při načítání kanálů neříká adresní řádek, Čtečka článků po spuštění neotevírá nepřečtené články a návrat Escapem do seznamu článků je rychlejší.
+- Opraveno: na konci aktualizace programů se objevila chyba „2 upgrades availa se nepodařilo aktualizovat“, kód 2316632084, i když se všechny programy aktualizovaly správně. Aktualizátor si spletl souhrnnou větu na konci seznamu s dalším programem.
+- Opraveno: když nebylo co aktualizovat, program mohl hlásit, že se seznam programů nepodařilo rozebrat. Teď řekne „Všechny programy jsou aktuální“.
+- Záznam o průběhu (log) se ukládá do složky Stažené, soubor aktualizator-log.txt. Každé spuštění ho přepíše.
+- Na konci program ohlásí, kde záznam je. Po stisku Enteru se ukončí a otevře složku Stažené se záznamem, takže ho při potížích snadno pošlete.
 
-== 24. prosince 2026 – Čtečka článků 0.25: nepřečtené články (testovací režim)
+== Představení aplikace: Čtečka článků a RSS čtečka 0.26 (testovací režim)
 
-- V RSS čtečce je na prvním řádku seznamu kanálů složka Nepřečtené se všemi nepřečtenými články ze všech kanálů.
-- Článek se bere jako přečtený, jakmile na jeho název přejdete kurzorem. V seznamu zůstane, dokud seznam znovu neotevřete.
-- V místní nabídce seznamu kanálů je Nastavení RSS čtečky: otevřít nepřečtené hned po spuštění, skrýt složku Nepřečtené a zobrazovat počty nepřečtených článků. Volby RSS už nejsou v nastavení Čtečky článků.
-- V místní nabídce seznamu kanálů i seznamu článků je Označit vše jako přečtené.
-- Kanál přejmenujete klávesou F2 nebo z místní nabídky. Klávesa Delete kanál smaže.
-- Po návratu Escapem stojí kurzor na kanálu, který jste otevřeli. F6 zastaví čtení.
-- Tlačítka v oknech programu se hlásí jen názvem, bez slov „dialog“ a „tlačítko“.
-- Kanály se stahují souběžně, takže nedostupný kanál nezdrží ostatní.
-- Skript pro JAWS a doplněk pro NVDA 1.7.6 nabídne program sám. Po instalaci restartujte odečítač.
+Čtečka článků slouží k jednoduchému čtení zpráv a článků s odečítačem JAWS nebo NVDA, případně hlasem Windows. Na stránce nemusíte nic hledat. Instalátor přidá na plochu dva zástupce: Čtečka článků otevře adresní řádek, RSS čtečka rovnou seznam vašich kanálů.
 
-== 23. prosince 2026 – Čtečka článků 0.24: RSS čtečka (testovací režim)
+Čtečka článků:
+- Napíšete adresu stránky nebo hledaný text a stisknete Enter. Nahoře máte rovnou seznam článků, každý na jednom řádku. Vybíráte šipkami, Enter článek otevře a přečte.
+- Článek se čte jako souvislý text bez reklam a bez hlášení odkazů a mezititulků. Ctrl+šipky nahoru a dolů skáčou po odstavcích.
+- Program si pamatuje, kde jste článek přestali číst. F12 otevře další článek, Escape vás vrátí o krok zpět.
+- Anglické stránky ukáže rovnou v češtině (text se kvůli tomu posílá službě Google Translate, v Nastavení to jde vypnout). Lištu s cookies se snaží potvrdit sám.
+- Oblíbené stránky máte na klávese F7.
 
-- Nová RSS čtečka. Na ploše a v nabídce Start je nový zástupce RSS čtečka, který otevře rovnou seznam kanálů. Ve Čtečce článků ho otevřete klávesou F11.
-- Šipkami nahoru a dolů vyberete kanál, Enter otevře seznam jeho článků, šipkami vyberete článek a další Enter ho otevře a přečte jako čistý text. Escape vás vrací o krok zpět: z článku do seznamu článků, ze seznamu článků do seznamu kanálů. F12 otevře další článek z kanálu.
-- V seznamu kanálů jsou tlačítka a místní nabídka Otevřít, Přidat kanál, Upravit, Smazat a Importovat ze souboru (OPML nebo seznam adres). Při přidání stačí adresa webu, program kanál sám najde a uloží jeho název. V místní nabídce je také Hledat kanál podle adresy webu.
-- Na stránce se souhlasem s cookies nebo reklamou jsou tlačítka souhlasu úplně nahoře.
-- Stejný odstavec ani upoutávka na jiný článek se v textu nečtou dvakrát, název článku se neopakuje.
-- Text v adresním řádku, který není adresa, se hledá přes Google.
-- Nad prvním článkem v seznamu už není prázdný odstavec ani slovo „stránka“.
-- Opraven skript pro JAWS, který se dosud nepřekládal. Doplněk pro NVDA 1.7.4 nabídne program sám. Po instalaci restartujte odečítač.
+RSS čtečka (zástupce na ploše, nebo klávesa F11 ve Čtečce článků):
+- Ukáže články z vybraných webů bez otevírání jejich stránek. Šipkami vyberete kanál, Enter otevře seznam článků, další Enter článek otevře a přečte. Escape vás vrací o krok zpět.
+- Kanál přidáte jen adresou webu, program ho sám najde a uloží jeho název. Seznam kanálů jde i importovat ze souboru.
+- Složka Nepřečtené na prvním řádku obsahuje nepřečtené články ze všech kanálů. V místní nabídce je Označit vše jako přečtené.
+- Ctrl+S uloží článek do textového souboru, Ctrl+Shift+C zkopíruje jeho adresu.
+- V místní nabídce seznamu kanálů je Nastavení RSS čtečky, například počty nepřečtených, stáří článků a způsob hlášení průběhu.
 
-== 22. prosince 2026 – Nová aplikace: Čtečka článků 0.23 (testovací režim)
+Shift+F1 kdykoli řekne klávesy pro místo, kde právě jste, v seznamu kanálů stačí F1. Skript pro JAWS a doplněk pro NVDA přidá instalátor, po instalaci odečítač restartujte.
 
-- Jednoduché čtení článků. Napíšete adresu stránky a stisknete Enter. Nahoře máte rovnou seznam článků, každý na jednom řádku. Šipkami se mezi nimi pohybujete a po Enteru se článek otevře a rovnou přečte. Na stránce nemusíte nic hledat.
-- Článek se čte jako souvislý text bez reklam a bez hlášení odkazů a mezititulků. Ctrl+šipky skáčou po odstavcích.
-- Program si pamatuje rozečtený článek, F12 otevře další článek ze seznamu a Escape vás vrátí do seznamu.
-- Lištu s cookies potvrdí sám, anglické stránky ukáže rovnou v češtině a oblíbené stránky máte na F7.
-- Funguje s JAWS i NVDA, skript a doplněk přidá instalátor sám. Po instalaci restartujte odečítač.
-
-== 22. prosince 2026 – Pošta a Editor 1.2026.1128.86 (testovací režim)
-
-- JAWS v seznamu složek říká počet nepřečtených zpráv jen jednou, i po prvním spuštění a po startu počítače.
-- Se zapnutým logováním v Nastavení zapisuje i skript JAWS své události do diagnostického logu.
-- Při otevření zprávy JAWS neříká předmět ani popisky polí a rovnou čte zprávu.
-- JAWS po otevření zprávy už neopakuje řádek zprávy ze seznamu.
-- Skript JAWS Pošta aktualizuje sama, JAWS je potřeba restartovat.
-
-== 22. prosince 2026 – Pošta a Editor 1.2026.1128.81 (testovací režim)
-
-- Editor otevírá soubory bez dotazu na uložení: pojmenovaný soubor se před otevřením dalšího uloží sám, neuložený text se uloží jako záložní kopie do Dokumentů.
-- NVDA v seznamu složek neříká „vybráno“, složku řekne jen jednou a při změně počtu nepřečtených řekne jen nový počet.
-- JAWS při změně počtu nepřečtených zpráv neopakuje číslo dvakrát a po restartu počítače neříká „seznam, 2 z 8“.
-- Po Escape ze seznamu zpráv JAWS i NVDA vždy řeknou složku.
-- Nabídka ikony v oznamovací oblasti se otevírá spolehlivě. Volba Po spuštění otevřít Doručenou poštu platí hned, i při obnovení okna z oznamovací oblasti.
-- Volitelné seskupení zpráv do vláken podle tématu (konference, lidé): šipka vpravo vlákno rozbalí, šipka vlevo sbalí. Zapnete ho v Zobrazovaných informacích, ve výchozím stavu je vypnuté.
-- Po smazání nebo přesunu zprávy se správně upraví počet nepřečtených v cílové složce a seznam cílové složky se obnoví.
-- Skript JAWS a doplněk NVDA Pošta aktualizuje sama, odečítač je potřeba restartovat.
-
-== 21. prosince 2026 – Přihlášení do konference MiniApps
-
-- V seznamu aplikací je nová položka Přihlášení do konference MiniApps. Po stisku Enteru se v prohlížeči otevře formulář, zadáte do něj svůj e-mail a tlačítkem Odeslat potvrdíte přihlášení.
-
-== 20. prosince 2026 – Poznámky 1.1.7 (testovací režim)
-
-- JAWS ani NVDA už neříkají název okna Poznámky – ani po spuštění, ani po přepnutí do programu. Zazní rovnou poznámka, na které stojí kurzor (název zůstává v titulku okna).
-- U tlačítek Přidat, Upravit a Smazat zazní jen jejich název, bez slova tlačítko.
-- Po aktualizaci doplňku pro NVDA se Poznámky po spuštění neptají na restart NVDA; doplněk se načte po příštím spuštění NVDA (například Ctrl+Alt+N).
-- Skript JAWS a doplněk NVDA Poznámky aktualizují samy, odečítač je potřeba restartovat.
-
-== 20. prosince 2026 – Pošta a Editor 1.2026.1128.69 (testovací režim)
-
-- V seznamu zpráv Ctrl+R odpoví na zprávu bez jejího otevření (Ctrl+F přeposílá stejně jako dosud). Odpovědět a Přeposlat jsou i v kontextové nabídce zprávy.
-- Kontakty jsou seřazené podle jména a pak příjmení (Jan Novák). Pořadí změníte v Zobrazovaných informacích, Řazení kontaktů: Jméno a příjmení, nebo Příjmení a jméno.
-- Při importu kontaktů a při ukládání odesílatele po odpovědi Pošta podle seznamu křestních jmen z kalendáře svátků pozná, co je jméno a co příjmení – i u zápisu Novák Jan nebo NOVÁK Jan. Tituly (Ing., Ph.D.) do jména neukládá. Kontaktu bez jména nebo příjmení chybějící část doplní a prohozené jméno a příjmení opraví.
-- Volba Neříkat prvky a informace kolem nich platí i v okně Kontakty: JAWS a NVDA řeknou jen Kontakty a rovnou kontakt, bez slova seznam a bez pořadí. Hledání podle počátečního písmene v seznamu zpráv a kontaktů pak také neříká pořadí. Skript JAWS a doplněk NVDA Pošta aktualizuje sama, odečítač je potřeba restartovat.
-- Drobné opravy stability.
-
-== 20. prosince 2026 – Poznámky 1.1.5 (testovací režim)
-
-- Poznámka s více řádky je v seznamu jen svým prvním řádkem. Celou ji uvidíte po Enteru v okně Úprava.
-- Po přidání nebo úpravě poznámky JAWS ani NVDA před hláškou Přidáno nebo Upraveno už neříkají název okna Poznámky (na pomalejších počítačích to znělo jako „Poznámky, přidáno“). Skript JAWS a doplněk NVDA Poznámky aktualizují samy, odečítač je potřeba restartovat.
-
-== 20. prosince 2026 – Chat s ChatGPT 0.3.19 (testovací režim)
-
-Novinky ze 17. až 20. prosince (verze 0.3.16 až 0.3.19). Vše je v testovacím režimu. Prosím napište mi, jestli je to takhle pro vás pohodlné a užitečné, jestli to má takhle smysl a co byste udělali jinak.
-
-- Hlasové povely bez internetu: mikrofon pořád čeká na krátká slova jako stop, další, zopakuj, kup, ano, ne nebo otázka (spustí diktování). Fungují i do čtení čtečky. Zapnete je v nabídce Hlas.
-- Hlasový režim (F3): otázku řeknete, Chat ji odešle, přečte odpověď a zase poslouchá. V nabídce Hlas si vyberete, co udělá po přečtení odpovědi: hned poslouchat, počkat na F2 nebo Escape, nebo počkat na slovo otázka.
-- Na otázku ChatGPT (třeba Mám potvrdit cookies? Kterou možnost vyberete?) stačí říct ano, ne nebo číslo a odpověď se rovnou odešle.
-- Nákupy: stačí napsat nebo říct obchod. Otevře se okno, kam obchod napíšete nebo nadiktujete (Rohlík, Košík, Globus, alza.cz a další). Rohlík a Košík se připojí přímo, ostatní obchody přes prohlížeč. Po nadiktování se Chat sám zeptá, jestli obchod otevřít.
-- Výsledky hledání v obchodě jsou v seznamu položek (aspoň 10, když jich obchod tolik má). Procházíte je šipkami nebo povely další a předchozí, klávesa V nebo povel přečti všechny je přečte všechny. Kup přidá zboží do košíku, k pokladně jde dojít i hlasem. Odeslání objednávky a platbu potvrzujete vždy jen klávesou.
-- Cookies ChatGPT potvrdí sám, souhlasy s podmínkami a zaškrtávací pole nikdy. Když stránka chce znát vaši polohu, Chat se zeptá, povolit jde i hlasem ano.
-- YouTube: hledání videí do seznamu, přehrání Enterem nebo povelem přehraj, hlasem pauza, další video, hlasitěji, potišeji. Přečtení příspěvků na Facebooku a jiných stránkách: Ctrl+Alt+Shift+P nebo povel přečti příspěvky.
-- Když dojde limit účtu ChatGPT, Chat to řekne i s datem obnovení a upozorní předem při 80 a 95 procentech. Předplatné ChatGPT (Plus, Pro) funguje bez API klíče, stačí se přihlásit svým účtem.
-- Volitelně jde Chat používat s vlastním OpenAI API klíčem (placené podle spotřeby, přesnější diktování a čtení hlasem OpenAI). Výchozí zůstává účet ChatGPT.
-- Nabídky jsou rozdělené podle témat (Soubor, Přílohy a obrazovka, Hlas, Web a nákupy, Oblíbené, Účet a služby, Nastavení, Nápověda). U každé volby je přímo v názvu zapnuto nebo vypnuto.
-- Opravy: Chat už nespadne po zobrazení seznamu položek; JAWS už nehlásí „volání neznámé funkce“; když Chat spadne, protokol z toho spuštění zůstane jako chat_cz_log_predchozi.txt ve složce %TEMP%. Při potížích ho prosím pošlete.
-- Když Chat aktualizuje svůj doplněk pro NVDA, už se po spuštění neptá na restart NVDA a sám ho nerestartuje. Jen to oznámí; doplněk se načte po příštím spuštění NVDA (nebo Ctrl+Alt+N). Na pomalejších počítačích restart NVDA z Chatu zdržoval Průzkumníka.
-
-== 19. prosince 2026 – Pošta a Editor 1.2026.1128.68 (testovací režim)
-
-- JAWS: se zapnutou volbou Neříkat prvky a informace kolem nich teď v seznamu složek a zpráv opravdu čte jen text položky, bez pořadí (jedna z osmi), i při pohybu šipkami. Skript JAWS Pošta aktualizuje sama, JAWS je potřeba restartovat.
-- Když se Doručená pošta otevírá sama po spuštění Pošty nebo po startu Windows, JAWS ani NVDA už neříkají „Doručená“ a rovnou čtou zprávy. Escape ze zpráv do složek dál řekne název složky.
-- Nové volby v Zobrazovaných informacích (výchozí vypnuto): Řadit zprávy od nejstarších (kurzor se postaví na nejstarší zprávu) a Seskupit zprávy podle odesílatele (zprávy od stejného člověka nebo ze stejné konference jsou pod sebou). Jde zapnout jednu i obě. Šipky, hledání podle počátečního písmene, Ctrl+U, mazání i přesun se řídí tím, jak jsou zprávy seřazené.
-
-== 18. prosince 2026 – Pošta a Editor 1.2026.1128.59 (testovací režim)
-
-- Nová volba Stručná hlášení (Nastavení, Zobrazované informace). Odečítač JAWS nebo NVDA pak v hlavním okně neříká Pošta, Složky seznam, Zprávy seznam, slovo tlačítko ani pořadí položky (jedna z osmi). Po otevření složky hned přečte zprávu, po Escape jen složku, třeba Doručená, u tlačítek jen jejich název. Vypnutá volba = jako dosud. Skript JAWS a doplněk NVDA Pošta aktualizuje sama, JAWS je potřeba restartovat.
-- Delete v otevřené zprávě: zpráva se smaže a hned se otevře a začne číst následující zpráva. Seznam zpráv, předmět ani název okna se mezitím nečtou.
-- Indikátor průběhu (mazání a přesun více zpráv, odesílání) hlásí 1 až 90 procent, závěrečných 100 procent už nehlásí; místo toho zazní výsledek, třeba Smazáno zpráv: 5.
-- Oprava: Pošta se na některých počítačích zasekla při přidávání účtu nebo se vůbec nespustila, když byl ve Windows poškozený hlas převodu textu na řeč (zjištěno u hlasu Nuance Vocalizer). Pošta hlas teď nejdřív vyzkouší mimo sebe, jednou za měsíc. Když nefunguje, běží bez něj a hlášení čte odečítač; jakmile hlas zase funguje, začne ho používat sama.
-- Pro řešení potíží: když Pošta přestane odpovídat a je zapnuté logování, zapíše do logu, kde se zasekla.
-
-== 18. prosince 2026 – Poznámky 1.1.4 (testovací režim)
-
-- Poznámky: s odečítačem JAWS se po přidání nebo smazání poznámky už neozve „pos“ před hláškou „Přidáno“. Oprava je nově přímo v programu, nejen ve skriptu pro JAWS.
-
-== 18. prosince 2026 – Poznámky 1.1.3 a Diktování pro Windows 2.6 (testovací režim)
-
-- Poznámky: s odečítačem JAWS se po přidání, úpravě nebo smazání poznámky už neozve useknuté „poz“ před hláškou „Přidáno“. Opravený skript pro JAWS se po spuštění Poznámek doinstaluje sám.
-- Diktování: nové modely OpenAI. Přepis řeči používá jen gpt-transcribe (starší whisper-1 OpenAI ruší), úprava textu nový model gpt-6.1-terra se zálohou gpt-5.6-terra. Starší modely řady GPT-4 a gpt-5-mini se už nepoužívají.
-- Diktování: když automatické nastavení proxy nefunguje (například na starších Windows), použije se výchozí nastavení a přepis i úprava textu fungují dál.
-
-== 16. prosince 2026 – Skener OCR 1.7 a Kopírka 1.1 (testovací režim)
-
-- Oprava: po posledních aktualizacích Windows mohly oba programy hlásit, že je skener vypnutý nebo odpojený, i když fungoval v jiných programech. Když je nainstalováno víc skenerů, programy je teď zkoušejí postupně, dokud nenajdou připojený, a řeknou, který připojený není.
-- Když jeden způsob skenování selže (ovladač TWAIN, Windows WIA nebo síťový skener), programy samy zkusí ostatní. Skener a způsob, který naposledy fungoval, si pamatují a příště začnou jím.
-- Papír v podavači: když je v podavači skeneru papír, skenuje se z podavače, jinak ze skla. U skenerů jen s podavačem se použije vždy podavač. Z podavače se vezme jen jedna stránka.
-- Prázdná stránka: když se naskenuje prázdné sklo nebo bílý papír, program zkusí podavač. Když je prázdná i potom, řekne „Stránka je prázdná“ a čeká na Enter; Kopírka nic nevytiskne.
-- Okno ovladače skeneru se otevře jen tehdy, když jiný způsob skenování není.
-- Síťový skener, který je zrovna zaneprázdněný, program počká; řekne „Skener je zaneprázdněný, čekám.“
-- Průběh se zapisuje do protokolu ve složce dočasných souborů (Windows+R, napište %TEMP% a Enter): skener_log.txt a kopirka_log.txt. Při potížích ho prosím pošlete.
-
-== 16. prosince 2026 – Chat s ChatGPT 0.3.15 (testovací režim)
-
-- Hlasový režim pozná konec čtení odpovědi podle zvuku čtečky: jakmile NVDA nebo JAWS dočte a chvíli je ticho, Chat hned začne poslouchat. Nezáleží na rychlosti řeči ani na hlasu. Když se zvuk čtečky sledovat nedá, délka čtení se odhadne.
-- Odpovědi s JAWS se v hlasovém režimu čtou celé. Před čtením odpovědi Chat řeč JAWS vždy zapne.
-- Při diktování s JAWS Chat počká, až domluvíte i delší větu.
-- Nová volba v nabídce Soubor: Hlasový režim: poslech spouštět ručně (F2 nebo Escape). Po přečtení odpovědi pak Chat počká, až poslech spustíte sami.
-- Když si po odpovědi čtete klávesami (šipky a podobně), poslech se odloží; spustíte ho F2 nebo Escape.
-- Skript JAWS pro Chat je upravený, po aktualizaci restartujte JAWS.
-- Důležité při prvním spuštění: po prvním zapnutí hlasového režimu nebo diktování se Windows někdy zeptají na sdílení hlasových klipů a je potřeba to potvrdit tlačítkem Ano. Během diktování je ale řeč čtečky ztlumená, takže dotaz neuslyšíte. Pokud vám po prvním spuštění diktování nebo hlasový režim nefunguje, zapněte si řeč čtečky (NVDA: Insert+S, dokud neuslyšíte Mluvit; JAWS: Insert+mezerník a pak S) a dotaz potvrďte tlačítkem Ano.
-
-== 16. prosince 2026 – Chat s ChatGPT 0.3.9 (testovací režim)
-
-- V hlasovém režimu s JAWS se poslech už nezapne před koncem odpovědi. JAWS přečte odpověď celou a skript pro Chat dá vědět, až JAWS dočte. Po aktualizaci je potřeba JAWS restartovat.
-- Když skript JAWS ještě není načtený, poslech začne podle opatrnějšího odhadu délky čtení.
-- Při odchodu z Chatu do jiného programu se řeč JAWS vždy zapne, ani při diktování nezůstane ztlumená.
-- Položky v nabídce se jmenují Diktování (F2) a Hlasový režim (F3).
-- Nová položka v nabídce Soubor: Zkontrolovat instalaci skriptu a doplňku odečítače. Ukáže, zda je skript JAWS a doplněk NVDA nainstalovaný a načtený.
-
-== 16. prosince 2026 – Chat s ChatGPT 0.3.8, Pošta a Editor 1.2026.1128.58 (testovací režim)
-
-Upozornění: i tyto změny jsou v testovacím režimu. Pokud narazíte na problém, dejte mi prosím vědět formulářem Nahlásit problém nebo návrh na zlepšení.
-
-Chat s ChatGPT 0.3.8:
-- Diktování dotazu (F2): Chat sám zapne hlasové psaní Windows, které je zdarma a umí česky (potřebuje mikrofon, internet a českou klávesnici). Řeknete dotaz, druhým F2 nebo Enterem ho odešlete. Escape diktování zruší.
-- Hlasový režim (F3 nebo nové tlačítko Hlasový režim před tlačítkem Odeslat): povídáte si s ChatGPT bez klávesnice. Po odmlce se dotaz sám odešle, odpověď přečte čtečka a pak se znovu poslouchá. Konec řeknete slovem konec, klávesou F3 nebo Escape.
-- S JAWS začne poslech hned, jak JAWS odpověď dočte (nebo když čtení přerušíte klávesou). U NVDA se zatím délka čtení odhaduje, Escape spustí poslech hned.
-- Během diktování a poslechu čtečka mlčí, aby nemluvila do mikrofonu. Chat si k tomu sám nainstaluje skript pro JAWS a doplněk pro NVDA (po instalaci doplňku nabídne restart NVDA, JAWS je potřeba restartovat). Řeč se zapne sama po skončení diktování, při přepnutí do jiného okna a nejpozději po minutě.
-- Položka Popsat okno se jmenuje Popsat okno, ve kterém stojí kurzor (Ctrl+Alt+Shift+O kdekoli ve Windows).
-- Doporučujeme sluchátka. Příručka je doplněná.
-
-Pošta a Editor 1.2026.1128.58:
-- Delete v otevřené zprávě zprávu smaže (podle nastavení s potvrzením) a rovnou otevře následující zprávu, kurzor je v jejím textu.
-- Když Pošta zrovna pracuje (třeba synchronizuje po návratu k počítači), stisk se už nezahodí s hlášením Chvilku počkejte, aplikace pracuje. Pošta si ho zapamatuje a provede, jakmile předchozí práce skončí. Týká se to otevření zprávy a složky, další a předchozí zprávy, mazání, přesunu, archivace, uložení a přeposlání. U mazání a přesunu se akce neprovede, když se seznam mezitím změnil.
-- Indikátor průběhu už na začátku neříká nulu (například jen Přesouvám 6 zpráv).
-
-== 16. prosince 2026 – Chat s ChatGPT 0.3.7 a Poznámky 1.1.2 (testovací režim)
-
-Upozornění: dnešní změny jsou v testovacím režimu. Zatím nebyly vyzkoušeny ve všech situacích, s JAWS i NVDA. Pokud narazíte na problém, dejte mi prosím vědět formulářem Nahlásit problém nebo návrh na zlepšení.
-
-Chat s ChatGPT 0.3.7:
-- Velké soubory a archivy ZIP: přiložit jde i velký soubor o velikosti několika gigabajtů. ChatGPT ho nedostane celý ve zprávě, ale hledá v něm sám a čte jen to, co k odpovědi potřebuje. Archiv ZIP se rozbalí. Soubor se jen čte, nic se v něm nemění.
-- Vytváření souborů: po zapnutí volby v nabídce Soubor může ChatGPT na požádání vytvořit soubor. Zapisuje jen do složky Dokumenty, Chat s ChatGPT, a program oznámí, co vzniklo.
-- Ovládání webového prohlížeče (zkušební): ChatGPT může otevřít stránku v Edge, číst ji, klikat a vyplňovat formuláře. Před každým kliknutím, psaním nebo odesláním se program zeptá v okně Ano/Ne. Hesla ani čísla karet ChatGPT nezadává. Ctrl+B přepne do okna prohlížeče a zpět. Potřebuje Node.js, program ho při zapnutí sám nainstaluje.
-- Popis obrazovky: Ctrl+Alt+Shift+O kdekoli ve Windows vyfotí aktivní okno a ChatGPT popíše, co v něm je: text, hlášení, tlačítka.
-- Vyhledávání na webu je teď vždy živé, takže ChatGPT zná aktuální zprávy, počasí nebo jízdní řády. Když vyhledáváním nic nenajde nebo se ptáte na konkrétní web, stáhne si stránku a prohledá ji sám (volba v nabídce Soubor, ve výchozím stavu zapnutá).
-- Oblíbené dotazy: nová nabídka Oblíbené (Alt+O) a klávesy Ctrl+1 až Ctrl+9. Dotaz se odešle jednou klávesou, a když k němu patří příloha, přiloží se sama (vezme se nejnovější soubor, který odpovídá zadání). Seznam dotazů upravíte v Poznámkovém bloku.
-- Kontextová nabídka (klávesa Aplikace nebo Shift+F10) v poli Zpráva, v Historii i v seznamu konverzací nabízí, co se dá v chatu právě dělat, včetně všech voleb z nabídky Soubor.
-- Meta Muse (volitelné, placené, vlastní API klíč): místo ChatGPT můžete psát s Muse od společnosti Meta. Muse umí i obrázky a po každé odpovědi zapíše do Historie počet tokenů a přibližnou cenu.
-- Příručka je doplněná o všechny novinky (kapitola 9).
-
-Poznámky 1.1.2:
-- Oprava: na některých počítačích JAWS četl dvakrát první poznámku po vstupu do seznamu a hlášky Poznámka byla přidána nebo upravena i s textem. Teď je čte jednou.
-
-== 14. prosince 2026 – Konference MiniApps
-
-Chcete dostávat e-mailem novinky a informace o aplikacích z MiniApps? Přihlaste se do konference MiniApps pomocí tohoto formuláře:
-https://1url.cz/@prihlasenidokonferenceminiapps
-
-== 13. prosince 2026 – Pošta a Editor 1.2026.1128.57
-
-Pošta – rychlejší práce i s mnoha složkami a zprávami:
-- Pošta si na pozadí předem stáhne 50 nejnovějších zpráv v každé složce, nejen v Doručené poště. Otevřená zpráva se pak zobrazí hned, bez čekání na server. U velkých zpráv se předem stáhne jen text a přílohy se dotáhnou, až když je otevřete.
-- Při opětovném otevření složky se ze serveru načtou jen změny: nové zprávy přibudou, smazané zmizí (i když jste je smazali na webu nebo v telefonu) a obnoví se, co je přečtené, označené hvězdičkou a zodpovězené.
-- Když má složka víc než 50 zpráv, další stránka se načte dopředu na pozadí, takže přechod na ni je okamžitý.
-- Kontrola nové pošty a počítání nepřečtených běží samostatně a nezdržuje otevírání složek ani zpráv.
-- U účtů s heslem server sám ohlásí novou zprávu, když Pošta běží na pozadí, takže se o ní dozvíte hned a ne až po intervalu kontroly.
-- U Gmailu a Microsoftu se seznam zpráv načítá a více vybraných zpráv maže nebo přesouvá najednou, jedním dotazem místo mnoha.
-- U Gmailu se nová pošta zjišťuje rychleji.
-- Stažené zprávy a seznamy složek se při zavření Pošty uloží na disk, zašifrované pod vaším účtem Windows (přečíst je můžete jen vy). Po dalším spuštění se otevřou hned. Ukládá se nejvýš 100 zpráv na složku a 48 MB celkem.
-- V Nastavení je nové zaškrtávátko Ukládat zprávy na disk (šifrovaně), ve výchozím stavu zapnuté, a tlačítko Smazat mezipaměť. Po vypnutí se uložené zprávy z disku hned smažou.
-- Smazané a přesunuté zprávy (i smazané na webu nebo v telefonu) se zapomenou i v paměti, takže se neukládají na disk.
-- Po návratu Pošty z oznamovací oblasti se první složka otevře rychleji, bez nového přihlášení k serveru.
-- Když je v Nastavení zapnuté otevření Doručené pošty po spuštění, Doručená pošta se ukáže hned po startu. Synchronizace ostatních složek proběhne až po ní a fokus vám nevezme. Případný spam se přesune do Doručené pošty ještě před jejím zobrazením.
-- Společná Doručená pošta všech účtů se načítá rychleji: k účtům se Pošta přihlásí najednou a zprávy z ní se předem stahují přednostně, i u Gmailu a Microsoftu.
-
-== 12. prosince 2026 – Poznámky 1.1.1
-
-Poznámky:
-- Poznámky si samy nainstalují skript pro JAWS a doplněk pro NVDA, stejně jako Pošta – po prvním spuštění a znovu, když chybí nebo jsou starší. V seznamu poznámek a v okně Nová a Úprava pak odečítač neohlašuje typ prvku (editační víceřádkové pole, edit, panel), čte jen text poznámky. JAWS je potřeba po instalaci restartovat, restart NVDA Poznámky nabídnou samy.
-- V Nastavení je nové zaškrtávátko Instalovat skripty pro JAWS a NVDA (ve výchozím stavu zapnuté).
-- Po otevření okna pro novou poznámku nebo úpravu odečítač řekne jen hlasem „Nová“ nebo „Úprava“; na braillském řádku je jen text poznámky.
-- V okně Nová a Úprava funguje označování textu jako v běžném editoru (Shift+šipky, Shift+Home a End, Ctrl+A označí vše), Ctrl+Backspace smaže slovo.
-- Na braillském řádku je v seznamu jen text poznámky, stejný, jaký čte odečítač.
-- Opraveno: synchronizace s Joplinem během otevřené úpravy už nemůže uložit změnu do jiné poznámky, zavření programu z hlavního panelu nezahodí rozepsanou poznámku a seznam se zobrazí celý i při velkém množství poznámek.
-
-== 11. prosince 2026 – Poznámky 1.1
-
-Poznámky:
-- Poznámka může mít více řádků. V seznamu je dál každá poznámka na jednom řádku, místo konců řádků je v ní lomítko („ / “). Mezerník zkopíruje poznámku i s konci řádků.
-- Okno pro přidání a úpravu poznámky nemá nadpis, takže na braillském řádku je jen samotný text poznámky. Text se při úpravě neoznačí a kurzor stojí na začátku textu, aby se omylem nepřepsal.
-- Po přidání, úpravě i smazání se kurzor vrátí do seznamu na danou poznámku. Odečítač nejdřív řekne „Přidáno.“, „Upraveno.“ nebo „Smazáno.“ a teprve potom text poznámky, jednou.
-- Hlášení programu se zobrazí i na braillském řádku NVDA a JAWS.
-- Po otevření stojí kurzor v seznamu na poznámce, na které jste skončili.
-- Nová nabídka Nástroje (levý Alt nebo Alt+N) s položkou Nastavení:
-  - Chování Enteru: Uložení poznámky (výchozí), nebo Nový řádek – pak se poznámka uloží klávesami Ctrl+Enter.
-  - Chování Home a End v seznamu: Začátek a konec seznamu (výchozí), nebo Začátek a konec poznámky.
-  - Po otevření poznámek: Přesun na nejnovější poznámku, nebo Přesun na posledně zobrazenou poznámku (výchozí).
-- Synchronizace s Joplinem zachová víceřádkové poznámky: v Joplinu je nadpisem první řádek a textem celá poznámka.
-- Příručka má nové kapitoly Nastavení a Hmatový (braillský) řádek.
-
-== 9. prosince 2026 – Poznámky 1.0 (instalátor), Diář 1.5
-
-Poznámky:
-- Poznámky se nově instalují instalátorem. Na Ploše a v nabídce Start budou zástupci Poznámky a Poznámky – příručka.
-- Poznámky se synchronizují s mobilem. Stáhněte si do iPhonu nebo Androidu aplikaci Joplin a zapněte v ní synchronizaci s OneDrive. Když je v počítači přihlášený stejný OneDrive, poznámky z počítače uvidíte v mobilu a poznámky z mobilu v aplikaci Poznámky.
-- Synchronizace probíhá potichu při otevření a zavření Poznámek. Okno ani ovládání se nemění.
-- Klávesa Delete v seznamu smaže poznámku hned, bez dotazu. Tlačítko Smazat se dál ptá.
-- Poznámky se ukládají do vaší uživatelské složky a bezpečněji, takže se nepoškodí ani při výpadku proudu. Dosavadní poznámky si program při prvním spuštění převezme sám.
-- Dřívější samostatnou aplikaci Poznámky stáhněte v MiniApps znovu jako instalátor.
-- Příručka má novou kapitolu o synchronizaci s mobilem.
-
-Diář:
-- Čas události se vybírá po pěti minutách.
-- Po přidání nebo úpravě zůstane kurzor na přidané či upravené události, po smazání na následující.
+Čtečka článků je v testovacím režimu. Připomínky a návrhy pošlete přes položku Nahlásit problém nebo návrh v MiniApps.
