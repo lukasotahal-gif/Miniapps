@@ -1,6 +1,17 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Aplikace stáhnete v MiniApps.
 
+== 25. prosince 2026 – Čtečka článků 0.27: opravy pro JAWS a NVDA (testovací režim)
+
+- JAWS: po zavření článku zůstane kurzor v seznamu na článku, který jste četli, a ne na prvním.
+- JAWS: klávesa Delete v seznamu kanálů kanál smaže.
+- NVDA: šipka nahoru a dolů v seznamu článků přechází vždy na celý článek, i když se dlouhý název zalomí na dva řádky.
+- Po zavření článku se už nečte jeho text, kurzor hned přejde do seznamu článků.
+- Program se ukončí hned, i s JAWS. NVDA po zavření neříká „panel“.
+- RSS čtečka začne stahovat kanály hned po spuštění, takže se otevře rychleji.
+- Složka Nepřečtené se otevře hned, pokud se kanály stáhly v posledních pěti minutách. Při pomalém připojení se v ní neobjeví přečtené články.
+- Skript pro JAWS a doplněk pro NVDA 1.7.7 nabídne program sám. Po instalaci restartujte odečítač.
+
 == 25. prosince 2026 – Pošta a Editor 1.2026.1128.89 (testovací režim)
 
 Pošta:
