@@ -1,6 +1,13 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Aplikace stáhnete v MiniApps.
 
+== 27. prosince 2026 – Čtečka článků 0.31 (testovací režim)
+
+- Program se po Alt+F4 spolehlivě ukončí a nezůstává na hlavním panelu. S NVDA se Alt+F4 předá programu i v režimu formuláře.
+- RSS čtečka se v hlavním panelu i při přepínání oken jmenuje RSS čtečka.
+- V RSS čtečce tlačítko Zavřít v seznamu kanálů ukončí program. Escape v seznamu kanálů nedělá nic.
+- Doplněk pro NVDA 1.8.0 nabídne program sám. Po instalaci restartujte NVDA.
+
 == 27. prosince 2026 – Čtečka článků 0.30 (testovací režim)
 
 - Opravena chyba verze 0.29: na některých počítačích se program nespustil a hlásil, že chybí součást Microsoft Edge WebView2 (kód 80070057). WebView2 není potřeba instalovat znovu, stačí aktualizovat Čtečku článků.
