@@ -1,6 +1,18 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Aplikace stáhnete v MiniApps.
 
+== 27. prosince 2026 – Čtečka článků 0.29: rychlejší RSS čtečka a další vylepšení (testovací režim)
+
+- Články jsou seřazené od nejnovějšího, i ve složce Nepřečtené ze všech kanálů dohromady. Po otevření kanálu je kurzor na prvním článku.
+- Nová volba v Nastavení RSS čtečky: Pamatovat pozici kurzoru v kanálu (výchozí vypnuto).
+- Při zapnutém Překladu anglických stránek se překládají i názvy článků anglických kanálů.
+- Rychlejší start a běh: program si stažené kanály pamatuje i po zavření, nezměněné kanály znovu nestahuje a pomalý kanál nebrzdí ostatní.
+- Dlouhé seznamy se ukazují po sto článcích, další ukáže tlačítko Další články.
+- Na Googlu jde potvrdit souhlas s cookies a Google se už neptá stále dokola.
+- JAWS: po otevření článku je kurzor na prvním nadpisu.
+- Okna O programu a Klávesy přečtou JAWS i NVDA celá.
+- Skript pro JAWS a doplněk pro NVDA 1.7.9 nabídne program sám. Po instalaci restartujte odečítač.
+
 == 26. prosince 2026 – Chat s ChatGPT 0.3.20 (testovací režim)
 
 - ChatGPT odpovídá podrobněji, podobně jako na webu ChatGPT.
