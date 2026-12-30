@@ -1,6 +1,11 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Aplikace stáhnete v MiniApps.
 
+== 30. prosince 2026 – Čtečka článků 0.33 (testovací režim)
+
+- Po zavření článku Escapem zůstane kurzor v seznamu na přečteném článku, s JAWS i s NVDA, i na pomalejším počítači. Program teď počká, až odečítač nový seznam opravdu načte, místo čekání pevně daný čas.
+- Skript pro JAWS a doplněk pro NVDA 1.8.2 nabídne program sám. Po instalaci restartujte odečítač.
+
 == 30. prosince 2026 – Čtečka článků 0.32 (testovací režim)
 
 - NVDA: přečtené články si program pamatuje i po zavření. Dřív se při zavření s NVDA nestihly uložit a po novém spuštění byly zase mezi nepřečtenými.
