@@ -1,6 +1,11 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Aplikace stáhnete v MiniApps.
 
+== 30. prosince 2026 – Čtečka článků 0.32 (testovací režim)
+
+- NVDA: přečtené články si program pamatuje i po zavření. Dřív se při zavření s NVDA nestihly uložit a po novém spuštění byly zase mezi nepřečtenými.
+- Opraveno ukládání prvního přečteného článku a poznání článku, v jehož názvu jsou dvojité nebo pevné mezery.
+
 == 30. prosince 2026 – Poznámky 1.1.9: volitelné chování Enteru a mezerníku (testovací režim)
 
 - V Nastavení si zvlášť pro Enter a zvlášť pro mezerník zvolíte, co mají v seznamu dělat: přečíst, upravit, nebo zkopírovat poznámku. Bez změny nastavení funguje vše jako dosud.
