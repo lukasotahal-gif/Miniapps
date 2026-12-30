@@ -1,6 +1,12 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Aplikace stáhnete v MiniApps.
 
+== 30. prosince 2026 – Čtečka článků 0.34 (testovací režim)
+
+- Po stisku tlačítka Další články je kurzor na prvním nově ukázaném článku, ne na posledním článku předchozí stovky.
+- Při rychlém přepínání mezi články, kanály a složkou Nepřečtené už kurzor neskáče o několik článků dál.
+- V článcích se nečtou technická hlášení webů, například že je zakázaný JavaScript nebo že máte vypnout blokování reklam.
+
 == 30. prosince 2026 – Čtečka článků 0.33 (testovací režim)
 
 - Po zavření článku Escapem zůstane kurzor v seznamu na přečteném článku, s JAWS i s NVDA, i na pomalejším počítači. Program teď počká, až odečítač nový seznam opravdu načte, místo čekání pevně daný čas.
