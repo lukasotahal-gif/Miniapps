@@ -1,6 +1,13 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Aplikace stáhnete v MiniApps.
 
+== 30. prosince 2026 – Poznámky 1.1.9: volitelné chování Enteru a mezerníku (testovací režim)
+
+- V Nastavení si zvlášť pro Enter a zvlášť pro mezerník zvolíte, co mají v seznamu dělat: přečíst, upravit, nebo zkopírovat poznámku. Bez změny nastavení funguje vše jako dosud.
+- Nové přečtení: poznámka se otevře v okně jen pro čtení a JAWS nebo NVDA ji sám celou přečte, podobně jako zprávu v Poště. Escape vás vrátí do seznamu.
+- Skript pro JAWS a doplněk pro NVDA si Poznámky aktualizují samy. Potom restartujte odečítač.
+- Příručka je doplněná.
+
 == 27. prosince 2026 – Čtečka článků 0.31 (testovací režim)
 
 - Program se po Alt+F4 spolehlivě ukončí a nezůstává na hlavním panelu. S NVDA se Alt+F4 předá programu i v režimu formuláře.
