@@ -1,10 +1,11 @@
 ﻿Novinky v aplikacích Lukáše Otáhala
 Aplikace stáhnete v MiniApps.
 
-== 31. prosince 2026 – Poznámky 1.1.10 (testovací režim)
+== 31. prosince 2026 – Poznámky 1.1.11 (testovací režim)
 
-- Poznámka může mít až 32 768 znaků. Dřív se poznámka delší než asi 4 000 znaků při synchronizaci s Joplinem usekla.
+- Poznámka už nemá pevný limit délky, vejde se do ní až milion znaků. Dřív se dlouhá poznámka při synchronizaci s Joplinem usekla.
 - Poznámky, které se dřív usekly, se při synchronizaci stáhnou z Joplinu znovu celé, pokud jste je mezitím v počítači neupravovali.
+- NVDA v okně čtení neříká „panel“ ani „editační víceřádkové pole“. Nový doplněk pro NVDA si Poznámky nainstalují samy. Potom restartujte NVDA.
 
 == 30. prosince 2026 – Čtečka článků 0.34 (testovací režim)
 
